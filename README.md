@@ -134,18 +134,6 @@ composer phpstan  # Run static analysis
 composer check    # Run both tests and analysis
 ```
 
-## Support & Contributions
-
-Composer EDD Plugin is a free and open-source project maintained by [LUBUS](https://lubus.in/).
-
-- **Bugs & Feature Requests:** Please open an issue in the [GitHub Issue Tracker](https://github.com/lubusIN/composer-edd-plugin/issues).
-- **Contributions:** Contributions are welcome! Please review [CONTRIBUTING.md](CONTRIBUTING.md) before submitting pull requests.
-- **Commercial Support:** If your organization needs dedicated assistance, custom implementation, or priority support, get in touch with [LUBUS](https://lubus.in/contact-us).
-
-## Security
-
-Please do not report security vulnerabilities publicly. If you identify a security issue, contact us privately at [https://lubus.in/contact-us](https://lubus.in/contact-us).
-
 ## Special Mentions
 
 - Inspiration: https://github.com/polylang/polylang/issues/3
@@ -156,6 +144,21 @@ Please do not report security vulnerabilities publicly. If you identify a securi
   - https://github.com/junaidbhura/composer-wp-pro-plugins/
   - https://github.com/szepeviktor/composer-envato
   - https://github.com/mautic/composer-plugin/
+
+## Support
+
+This is an open-source project built and maintained by [LUBUS](https://lubus.in) in our own time alongside client work. We respond when we can, and clear, reproducible reports get the fastest answers.
+
+* **Community Help:** Have a question, hit a bug, or want to suggest a feature? [Open an issue](../../issues) or [start a discussion](../../discussions) and we’ll point you in the right direction.
+* **Commercial Support:** Need dedicated assistance, custom development, or priority support for your organization? [Book a call](https://book.lubus.in/).
+* **Sponsor:** This project stays open and free. If it saves you time or powers your work, [sponsoring on GitHub](https://github.com/sponsors/lubusIN) buys us more time to ship improvements, fix issues faster, and share more tools with the community.
+
+## Contributing
+
+Contributions are welcome!
+
+* **Guidelines:** Review our [Contributing Guidelines](https://github.com/lubusIN/.github/blob/main/CONTRIBUTING.md) before getting started.
+* **Security:** Found a vulnerability? Please follow our [Security Policy](https://github.com/lubusIN/.github/blob/main/SECURITY.md) instead of opening a public issue.
 
 ## Meet Your Artisans
 
